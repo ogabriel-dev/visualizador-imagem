@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visualizador de Imagens</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="blob-outer-container">
+      <div class="blob-inner-container">
+        <div class="blob"></div>
+      </div>
+    </div>
+    <div class="grid-container">
+      <div
+        class="grid-item"
+        data-index="0"
+        style="
+          background-image: url('https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg');
+        "
+      ></div>
+      <div
+        class="grid-item"
+        data-index="1"
+        style="
+          background-image: url('https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg');
+        "
+      ></div>
+      <div
+        class="grid-item"
+        data-index="2"
+        style="
+          background-image: url('https://images.pexels.com/photos/688660/pexels-photo-688660.jpeg');
+        "
+      ></div>
+      <div
+        class="grid-item"
+        data-index="3"
+        style="
+          background-image: url('https://images.pexels.com/photos/1592384/pexels-photo-1592384.jpeg');
+        "
+      ></div>
+      <div
+        class="grid-item"
+        data-index="4"
+        style="
+          background-image: url('https://images.pexels.com/photos/1148399/pexels-photo-1148399.jpeg');
+        "
+      ></div>
+      <div
+        class="grid-item"
+        data-index="5"
+        style="
+          background-image: url('https://images.pexels.com/photos/1314436/pexels-photo-1314436.jpeg');
+        "
+      ></div>
+    </div>
+
+    <div id="viewer" class="viewer hidden">
+      <span class="close">&times;</span>
+      <img id="viewer-img" src="" alt="Imagem" />
+      <button class="prev">&#10094;</button>
+      <button class="next">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
